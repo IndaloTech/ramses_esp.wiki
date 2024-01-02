@@ -11,16 +11,18 @@ The **red** LED (nearest the USB connector) is a power indicator.  It shows the 
 The **blue** and **green** LEDs are between the SMA connector and the WROOM-1 module, the **blue** one being closest to the antenna.
 These two LEDs have the potential to be used in various ways by the firmware.
 
-The default behaviour of the **blue** LED is to show detection of RAMSES messages by the cc1101 (including messages with errors)
-The default behaviour of the **green** LED is to show transmission of RAMSES messages by the cc1101.
+The default behaviour of the **blue** LED is to show detection of RAMSES messages by the cc1101 (TX) (including messages with errors)
+The default behaviour of the **green** LED is to show transmission of RAMSES messages by the cc1101 (RX).
+
+![](https://github.com/IndaloTech/ramses_esp/wiki/images/ramses_esp.jpg)
 
 The two buttons are located either side of the USB connector.
 The button on the far side to the SMA connector is the **RESET** button.  When pressed this places the ESP32-S3 in a hard reset state.
-The button nearest the power LED is the **FUNC** button.  This can be used to trigger various events according to a combination of short, long or very long presses.
+The button nearest the power LED is the **FUNCTION** button.  This can be used to trigger various events according to a combination of short, long or very long presses.
 
 When inserted in a PC USB port it presents TWO serial interfaces.
 On Windows these appear in Device Manager as 
 USB JTAG/Serial debug unit (Interface 0) (COMxx)
-USB JTAG/Serial debug unit (Interface 1) (COMyy)
+USB JTAG/Serial debug unit (Interface 2) (COMyy)
 
 Only Interface 0 is currently used by RAMSES_ESP firmware.

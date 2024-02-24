@@ -63,5 +63,13 @@ timezone GMT
 ```
 Other timezones can be specified with the full definition.
 
+## Utility Commands
+* cmd
+
+List utility commands
+* reset
+
+Trigger a software reset
+
 
 

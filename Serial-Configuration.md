@@ -33,7 +33,7 @@ To trigger an OTA update use the following command
 
 Configuration TBD
 
-## SNTP configuratiom
+## SNTP configuration
 * sntp server _SERVER-NAME_
 ```
 e.g.

@@ -1,5 +1,7 @@
 When initially programmed the only configuration possible is via the USB Serial connection (Interface 0)
 
+Note that all commands are case sensitive.
+
 ## WiFi Configuration
 The connection to a local 2.4GHz WiFi network is performed via 2 commands
 * wifi ssid _SSID_
@@ -36,6 +38,28 @@ e.g.
 sntp server pool.ntp.org
 ```
 
+## Timezone Configuration
+* timezone _TIMEZONE-STRING_
+
+The format of _TIMEZONE-STRING_ is as specified in [gnu libc documentation](https://www.gnu.org/software/libc/manual/html_node/TZ-Variable.html).  These strings are easily mis-typed so the firmware includes abbreviations for the main European zones.
+
+These abbreviations can be seen by entering the timezone command without parameters
+```
+e.g.
+timezone
+Supported timezones (For other zones specify full string)
+GMT  GMT0BST+1,M3.5.0/01,M10.5.0/02
+CET  CET-1CEST0,M3.5.0/02,M10.5.0/03
+EET  EET-2EEST-1,M3.5.0/03,M10.5.0/04
+WET  WET0WEST+1,M3.5.0/01,M10.5.0/02
+IST  IST-1GMT0,M10.5.0/02,M3.5.0/01
+```
+To use the abbreviation just specify the abbreviation as the parameter - **note: this is case sensitive**
+```
+e.g.
+timezone GMT
+```
+Other timezones can be specified with the full definition.
 
 
 

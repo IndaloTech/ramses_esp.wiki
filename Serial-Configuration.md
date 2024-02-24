@@ -14,6 +14,13 @@ Once new values have been specified it is necessary to trigger a new connection 
 * mqtt broker _BROKER-URL_
 * mqtt user _USERNAME_
 * mqtt password _PASSWORD_
+```
+e.g.
+mqtt broker http://192.168.253.251:1883
+mqtt user mqtt_user
+mqtt password secret
+```
+
 
 ## OTA Configuration
 The default OTA configuration will load the LATEST release from the RAMSES_ESP code repository

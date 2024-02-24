@@ -6,7 +6,12 @@ RAMSES
        |
        -- <gateway id>
 	      |
-              -- status
+              -- info
+              |    |-- firmware
+              |    |-- version
+              |
+              -- cmd
+              |    |-- result
               |
               -- RX
 ```
@@ -19,7 +24,8 @@ RAMSES
        |
        -- <gateway id>
 	      |
-              -- control
+              -- cmd
+              |    |-- cmd
               |
               -- TX
 ```

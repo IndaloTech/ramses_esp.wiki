@@ -11,7 +11,9 @@ Once new values have been specified it is necessary to trigger a new connection 
 * wifi restart
 
 ## MQTT Configuration
-TBD
+* mqtt broker _BROKER-URL_
+* mqtt user _USERNAME_
+* mqtt password _PASSWORD_
 
 ## OTA Configuration
 The default OTA configuration will load the LATEST release from the RAMSES_ESP code repository

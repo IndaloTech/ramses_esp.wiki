@@ -20,11 +20,11 @@ Once new values have been specified it is necessary to trigger a new connection 
 * mqtt password _PASSWORD_
 ```
 e.g.
-mqtt broker http://192.168.253.251:1883
 mqtt user mqtt_user
 mqtt password secret
+mqtt broker http://192.168.253.251:1883
 ```
-
+Note an attempt to connect to the broker will be made as soon as _mqtt broker_ is issued.  If required, specify the username and password first.
 
 ## OTA Configuration
 The default OTA configuration will load the LATEST release from the RAMSES_ESP code repository

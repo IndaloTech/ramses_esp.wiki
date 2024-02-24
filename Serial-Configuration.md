@@ -29,5 +29,13 @@ To trigger an OTA update use the following command
 
 Configuration TBD
 
+## SNTP configuratiom
+* sntp server _SERVER-NAME_
+```
+e.g.
+sntp server pool.ntp.org
+```
+
+
 
 

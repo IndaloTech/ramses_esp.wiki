@@ -48,3 +48,18 @@ The CLI produces a basic JSON response in `cmd/result`
   "return":<command result code>
 }
 ```
+## rx
+Radio messages received by the device are published by the device here in JSON format
+```
+{
+  "msg": "<received message as reported in serial interface",
+  "ts": "<device time that RX completed>"
+}
+```
+## tx
+Radio messages to be transmitted by the device are published here by the host application in JSON format
+```
+{
+  "msg": "<message to be transmitted as sent to the serial interface",
+}
+```

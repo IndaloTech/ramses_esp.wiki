@@ -26,13 +26,13 @@ mqtt broker http://192.168.253.251:1883
 ```
 Note an attempt to connect to the broker will be made as soon as _mqtt broker_ is issued.  If required, specify the username and password first.
 
-## OTA Configuration
-The default OTA configuration will load the LATEST release from the RAMSES_ESP code repository
+## OTA Updates
+The default OTA configuration will attempt to download the LATEST release from the RAMSES_ESP code repository
 To trigger an OTA update use the following command
 
 `ota start`
 
-This will only perform an update if the current firmware version is different to the `latest` version in the github repository
+This will only perform an update if the device firmware version is different to the `latest` version in the github repository
 
 To force an update when the github version matches the existing device version use
 

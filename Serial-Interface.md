@@ -2,7 +2,7 @@ When initially programmed the only configuration possible is via the USB Serial 
 
 Note that all commands are case sensitive.
 
-Once WiFi and MQTT have been configured all commands can be issued via topic `RAMSES/Gateway/<gateway id>/cmd`
+Once WiFi and MQTT have been configured all commands can be issued via topic ['RAMSES/Gateway/gateway id/cmd'](https://github.com/IndaloTech/ramses_esp/wiki/MQTT#cmd)
 
 ## WiFi Configuration
 The connection to a local 2.4GHz WiFi network is performed via 2 commands

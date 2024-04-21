@@ -11,9 +11,9 @@ RAMSES
               |    |-- version
               |
               -- cmd
-              |    |-- result
+              |    |-- cmd
               |
-              -- RX
+              -- rx
 ```
 
 and will subscribe to the following tree
@@ -25,7 +25,7 @@ RAMSES
        -- <gateway id>
 	      |
               -- cmd
-              |    |-- cmd
+              |    |-- result
               |
-              -- TX
+              -- tx
 ```

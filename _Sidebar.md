@@ -4,7 +4,7 @@
 
 * [Hardware](https://github.com/IndaloTech/ramses_esp/wiki/Hardware)
 
-* [Serial Configuration](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Configuration)
+* [Serial Interface](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Interface)
     * [Wifi Configuration](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Configuration#wifi-Configuration)
     * [MQTT Configuration](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Configuration#mqtt-Configuration)
     * [OTA Configuration](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Configuration#wifi-Configuration)

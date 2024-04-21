@@ -5,12 +5,12 @@
 * [Hardware](https://github.com/IndaloTech/ramses_esp/wiki/Hardware)
 
 * [Serial Interface](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Interface)
-    * [Wifi Configuration](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Configuration#wifi-Configuration)
-    * [MQTT Configuration](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Configuration#mqtt-Configuration)
-    * [OTA Updates](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Configuration#OTA-Updates)
-    * [SNTP Configuration](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Configuration#sntp-Configuration) 
-    * [Timezone Configuration](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Configuration#timezone-Configuration) 
-    * [Utility commands](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Configuration#utility-Commands) 
+    * [Wifi Configuration](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Interface#wifi-configuration)
+    * [MQTT Configuration](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Interface#mqtt-configuration)
+    * [OTA Updates](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Interface#ota-updates)
+    * [SNTP Configuration](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Interface#sntp-configuration) 
+    * [Timezone Configuration](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Interface#timezone-configuration) 
+    * [Utility commands](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Interface#utility-Commands) 
 
 * [MQTT](https://github.com/IndaloTech/ramses_esp/wiki/MQTT)
     * [gateway id](https://github.com/IndaloTech/ramses_esp/wiki/MQTT#gateway-id)

@@ -10,7 +10,8 @@
     * [OTA Updates](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Interface#ota-updates)
     * [SNTP Configuration](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Interface#sntp-configuration) 
     * [Timezone Configuration](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Interface#timezone-configuration) 
-    * [Utility commands](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Interface#utility-Commands) 
+    * [Debug](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Interface#debug) 
+    * [Utility commands](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Interface#utility-commands) 
 
 * [MQTT](https://github.com/IndaloTech/ramses_esp/wiki/MQTT)
     * [gateway id](https://github.com/IndaloTech/ramses_esp/wiki/MQTT#gateway-id)

@@ -13,4 +13,4 @@
     * [Utility commands](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Configuration#utility-Commands) 
 
 * [MQTT](https://github.com/IndaloTech/ramses_esp/wiki/MQTT)
-
+    * [Gateway ID](https://github.com/IndaloTech/ramses_esp/wiki/MQTT#gateway-id)

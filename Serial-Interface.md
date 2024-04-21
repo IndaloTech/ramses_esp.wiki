@@ -29,9 +29,26 @@ Note an attempt to connect to the broker will be made as soon as _mqtt broker_ i
 ## OTA Configuration
 The default OTA configuration will load the LATEST release from the RAMSES_ESP code repository
 To trigger an OTA update use the following command
-* ota start
 
-Configuration TBD
+`ota start`
+
+This will only perform an update if the current firmware version is different to the `latest` version in the github repository
+
+To force an update when the github version matches the existing device version use
+
+`ota force`
+
+To download a specific version rather than latest use
+```
+ota version <tag>
+ota start
+```
+
+If you have cloned the RAMSES_ESP repository use the following to use tour own copy.
+
+```ota url <https://github.com/your repoistory>
+```
+
 
 ## SNTP configuration
 * sntp server _SERVER-NAME_

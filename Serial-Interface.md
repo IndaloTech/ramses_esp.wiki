@@ -82,6 +82,24 @@ timezone GMT
 ```
 Other timezones can be specified with the full definition.
 
+## Debug
+Control the quantity of ESP LOG output.
+
+By default all ESP Log output is suppressed.
+
+There is a master level of output that limits the level of output from all modules.
+
+This can be changed using
+```
+debug master <none|error|warn|info|debug|verbose>
+```
+
+the log output for each module identified by the corresponding `TAG` value can be controlled with
+```
+debug filter <tag> <none|error|warn|info|debug|verbose>
+```
+**NOTE**: `<tag>` is case sensitive
+
 ## Utility Commands
 * cmd
 

@@ -7,7 +7,7 @@
 * [Serial Interface](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Interface)
     * [Wifi Configuration](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Configuration#wifi-Configuration)
     * [MQTT Configuration](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Configuration#mqtt-Configuration)
-    * [OTA Configuration](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Configuration#wifi-Configuration)
+    * [OTA Updates](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Configuration#OTA-Updates)
     * [SNTP Configuration](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Configuration#sntp-Configuration) 
     * [Timezone Configuration](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Configuration#timezone-Configuration) 
     * [Utility commands](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Configuration#utility-Commands) 

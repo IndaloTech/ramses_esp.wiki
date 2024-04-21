@@ -15,3 +15,5 @@
 * [MQTT](https://github.com/IndaloTech/ramses_esp/wiki/MQTT)
     * [gateway id](https://github.com/IndaloTech/ramses_esp/wiki/MQTT#gateway-id)
     * [cmd](https://github.com/IndaloTech/ramses_esp/wiki/MQTT/_edit#cmd)
+    * [rx](https://github.com/IndaloTech/ramses_esp/wiki/MQTT/_edit#rx)
+    * [tx](https://github.com/IndaloTech/ramses_esp/wiki/MQTT/_edit#tx)

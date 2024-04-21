@@ -44,10 +44,11 @@ ota version <tag>
 ota start
 ```
 
-If you have cloned the RAMSES_ESP repository use the following to use tour own copy.
-
-```ota url <https://github.com/your repoistory>
+If you have cloned the RAMSES_ESP repository use the following to use your own copy.
 ```
+ota url <https://github.com/your repoistory>
+```
+**NOTE**: the logic for latest and specific version paths assume github behaviour
 
 
 ## SNTP configuration

@@ -11,7 +11,7 @@ RAMSES
               |    |-- version
               |
               -- cmd
-              |    |-- cmd
+              |    |-- result
               |
               -- rx
 ```
@@ -24,7 +24,7 @@ RAMSES
        -- <gateway id>
 	      |
               -- cmd
-              |    |-- result
+              |    |-- cmd
               |
               -- tx
 ```

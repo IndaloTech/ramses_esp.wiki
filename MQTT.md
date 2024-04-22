@@ -2,7 +2,7 @@ When an MQTT broker is configured the device will publish the following tree
 ```
 RAMSES
   |
-  -- Gateway
+  -- GATEWAY
        |
        -- <gateway id>
 	      |
@@ -19,7 +19,7 @@ and will subscribe to the following tree
 ```
 RAMSES
   |
-  -- Gateway
+  -- GATEWAY
        |
        -- <gateway id>
 	      |

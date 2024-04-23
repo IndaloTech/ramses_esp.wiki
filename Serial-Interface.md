@@ -69,10 +69,10 @@ These abbreviations can be seen by entering the timezone command without paramet
 e.g.
 timezone
 Supported timezones (For other zones specify full string)
-GMT  GMT0BST+1,M3.5.0/01,M10.5.0/02
-CET  CET-1CEST0,M3.5.0/02,M10.5.0/03
-EET  EET-2EEST-1,M3.5.0/03,M10.5.0/04
-WET  WET0WEST+1,M3.5.0/01,M10.5.0/02
+GMT  GMT0BST-1,M3.5.0/01,M10.5.0/02
+CET  CET-1CEST-2,M3.5.0/02,M10.5.0/03
+EET  EET-2EEST-3,M3.5.0/03,M10.5.0/04
+WET  WET0WEST-1,M3.5.0/01,M10.5.0/02
 IST  IST-1GMT0,M10.5.0/02,M3.5.0/01
 ```
 To use the abbreviation just specify the abbreviation as the parameter - **note: this is case sensitive**

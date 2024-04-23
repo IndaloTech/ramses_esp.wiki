@@ -23,7 +23,7 @@ Once new values have been specified it is necessary to trigger a new connection 
 e.g.
 mqtt user mqtt_user
 mqtt password secret
-mqtt broker http://192.168.253.251:1883
+mqtt broker mqtt://192.168.253.251:1883
 ```
 Note an attempt to connect to the broker will be made as soon as _mqtt broker_ is issued.  If required, specify the username and password first.
 

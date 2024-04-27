@@ -11,8 +11,8 @@ The **red** LED (nearest the USB connector) is a power indicator.  It shows the 
 The **blue** and **green** LEDs are between the SMA connector and the WROOM-1 module, the **blue** one being closest to the antenna.
 These two LEDs have the potential to be used in various ways by the firmware.
 
-The default behaviour of the **blue** LED is to show detection of RAMSES messages by the cc1101 (TX) (including messages with errors)
-The default behaviour of the **green** LED is to show transmission of RAMSES messages by the cc1101 (RX).
+The default behaviour of the **blue** LED is to show detection of RAMSES messages by the cc1101 (RX) (including messages with errors)
+The default behaviour of the **green** LED is to show transmission of RAMSES messages by the cc1101 (TX).
 
 ![](https://github.com/IndaloTech/ramses_esp/wiki/images/ramses_esp.jpg)
 

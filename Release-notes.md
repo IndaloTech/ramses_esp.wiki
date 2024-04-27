@@ -1,4 +1,5 @@
-* v0.4.4 Convert MQTT TX to JSON
+* v0.4.4 Convert MQTT TX to JSON.
+Fixes [Tx topic should accept command packets as JSON and not string](https://github.com/IndaloTech/ramses_esp/issues/2)
 
 * v0.4.3 Fix timezone DST offsets
 

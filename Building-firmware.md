@@ -1,0 +1,1 @@
+The firmware as provided in this repository is configured for the 

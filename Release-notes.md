@@ -1,3 +1,7 @@
+* v0.4.4 Convert MQTT TX to JSON
+
+* v0.4.3 Fix timezone DST offsets
+
 * v0.4.2 Add LOG filter control
 
 * v0.4.1 OTA enhancements

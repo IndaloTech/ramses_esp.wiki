@@ -1,1 +1,1 @@
-The firmware as provided in this repository is configured for the 
+The firmware as provided in this repository is configured for the [ramses_esp](simple_ota_example fails after upgrade to idf v5.1.2 from v 5.1.1 (IDFGH-12486) #13497)

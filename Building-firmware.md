@@ -1,5 +1,9 @@
-The firmware as provided in this repository is configured for the [ramses_esp](https://github.com/IndaloTech/ramses_esp/wiki/Hardware#indalotech-ramses_esp).  Other platforms may require changes to various Kconfig.projbuild (and other) files.
+**You should only need to do this if you are modifying the firmware in some way.**
 
+New firmware releases are available via [OTA Updates](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Interface#ota-updates).
+***
+The firmware as provided in this repository is configured for the [ramses_esp](https://github.com/IndaloTech/ramses_esp/wiki/Hardware#indalotech-ramses_esp).  Other platforms may require changes to various Kconfig.projbuild (and other) files.
+***
 The steps to build and flash the standard firmware on **windows** are
 1. Install Espressif IDF
 

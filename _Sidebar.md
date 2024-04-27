@@ -14,6 +14,9 @@
 
 * [MQTT](https://github.com/IndaloTech/ramses_esp/wiki/MQTT)
     * [MQTT Broker](https://github.com/IndaloTech/ramses_esp/wiki/MQTT#mqtt_broker)
+      * [Home Assistant MQTT Broker Addon](https://github.com/IndaloTech/ramses_esp/wiki/MQTT#home-assistant-mqtt-broker-addon)
+      * [Mosquitto](https://github.com/IndaloTech/ramses_esp/wiki/MQTT#mosquitto)
+
     * [MQTT Explorer](https://github.com/IndaloTech/ramses_esp/wiki/MQTT#mqtt_explorer)
     * [MQTT Topics](https://github.com/IndaloTech/ramses_esp/wiki/MQTT#mqtt_topics)
       * [gateway id](https://github.com/IndaloTech/ramses_esp/wiki/MQTT#gateway-id)

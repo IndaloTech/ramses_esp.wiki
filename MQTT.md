@@ -1,3 +1,19 @@
+# MQTT Broker 
+To use MQTT as the host interface you need an MQTT Broker in your network
+
+There are a number of choices including:
+## Home Assistant MQTT Broker Addon
+This is normally only available if you are running [Home Assitant OS](https://github.com/home-assistant/operating-system).  It's not available if you are running Home Assistant in a container such as docker.
+
+See [Home Assistant Add-on: Mosquitto broker](https://github.com/home-assistant/operating-system) for installation instructions.
+
+## Mosquitto 
+An open source implementation of both an MQTT Broker and a client
+
+Installation depends on your platform/OS.
+
+See here [Mosquitto download](https://mosquitto.org/download/)
+# MQTT Topics
 When an MQTT broker is configured the device will publish the following tree
 ```
 RAMSES

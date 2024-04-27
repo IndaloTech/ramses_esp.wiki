@@ -1,8 +1,7 @@
 [RAMSES_ESP](https://github.com/IndaloTech/ramses_esp/wiki/ramses_esp)
-
 * [Release Notes](https://github.com/IndaloTech/ramses_esp/wiki/Release-notes)
-
 * [Hardware](https://github.com/IndaloTech/ramses_esp/wiki/Hardware)
+* [Building Firmware](https://github.com/IndaloTech/ramses_esp/wiki/Building-firmware)
 
 * [Serial Interface](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Interface)
     * [Wifi Configuration](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Interface#wifi-configuration)

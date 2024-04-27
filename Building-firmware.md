@@ -30,16 +30,20 @@ The steps to build and flash the standard firmware on **windows** are
 
 3. Insert the ramses_esp in a host USB port and identify the device address
 
-   Open device manager and identify the COM port **COMxx**
+   Open device manager and identify the COM port **COMnn**
 
 4. Build and flash the firmware
-   In the following lines **COM** must be uppercase
+
+   In the following lines **COMnn** must be uppercase
    ```
    idf.py set-target esp32-s3
    idf.py build
-   idf.py -p COMxx flash
+   idf.py -p COMnn flash
    ```
    to verify the firmware is running the following will open a _serial_ connection to the device
    ```
-   idf.py -p COMxx monitor
+   idf.py -p COMnn monitor
    ```
+
+**NOTE:** You can re-run the appropriate IDF CMD script by locating it using _\<Windows Key\>ESP-IDF_
+

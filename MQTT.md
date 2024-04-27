@@ -12,7 +12,16 @@ An open source implementation of both an MQTT Broker and a client
 
 Installation depends on your platform/OS.
 
-See here [Mosquitto download](https://mosquitto.org/download/)
+See here [Mosquitto download](https://mosquitto.org/download/).  
+
+Installing Mosquitto will also give you access to command line subscribe and publish tools.
+
+# MQTT Explorer
+A useful graphical interface that will allow you to test and control MQTT devices.
+
+[MQTT Explorer](https://mqtt-explorer.com/) allows you to easily subscribe to and publish MQTT topics.
+
+
 # MQTT Topics
 When an MQTT broker is configured the device will publish the following tree
 ```
@@ -69,7 +78,7 @@ Radio messages received by the device are published by the device here in JSON f
 ```
 {
   "msg": "<received message as reported in serial interface",
-  "ts": "<device time that RX completed>"
+  "ts": "<device time when RX completed>"
 }
 ```
 ## tx

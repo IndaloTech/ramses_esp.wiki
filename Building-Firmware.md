@@ -30,7 +30,9 @@ The steps to build and flash the standard firmware on **windows** are
 
 3. Insert the ramses_esp in a host USB port and identify the device address
 
-   Open device manager and identify the COM port **COMnn**
+   Open device manager and identify the COM port **COMnn**.  
+
+   It should appear as _USB JTAG/Serial debug unit (interface 0)(COMnn)_
 
 4. Build and flash the firmware
 

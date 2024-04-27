@@ -1,4 +1,4 @@
-**You should only need to do this if you are modifying the firmware in some way.**
+**YOU SHOULD ONLY NEED TO DO THIS IF YOU ARE MODIFYING THE FIRMWARE IN SOME WAY**
 
 New firmware releases are available via [OTA Updates](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Interface#ota-updates).
 ***

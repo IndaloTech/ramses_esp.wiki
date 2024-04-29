@@ -92,8 +92,22 @@ timezone GMT
 ```
 Other timezones can be specified with the full definition.
 
+## None Volatile Parameters
+Most of the command parameters are stored in flash as NVS data.
+
+The following commands can be used to manipulate and examine (most of) the stored parameters
+* nvs dump
+* nvs erase \<namespace\>
+
+`nvs dump` will report the stored values in each nvs namespace - except \<blob\> data
+
+`nvs erase <namespace>` will erase all the parameters in the specified _namespace_.
+
+`nvs erase *` will completely clear the NVS data.
+
+
 ## Debug
-Control the quantity of ESP LOG output.
+Control the quantity of ESP LOG output (Volatile)
 
 By default all ESP Log output is suppressed.
 

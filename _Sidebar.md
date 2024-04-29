@@ -9,6 +9,7 @@
     * [OTA Updates](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Interface#ota-updates)
     * [SNTP Configuration](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Interface#sntp-configuration) 
     * [Timezone Configuration](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Interface#timezone-configuration) 
+    * [None Volatile Storage](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Interface#none-volatile-storage) 
     * [Debug](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Interface#debug) 
     * [Utility commands](https://github.com/IndaloTech/ramses_esp/wiki/Serial-Interface#utility-commands) 
 

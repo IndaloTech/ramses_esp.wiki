@@ -92,7 +92,7 @@ timezone GMT
 ```
 Other timezones can be specified with the full definition.
 
-## None Volatile Parameters
+## None Volatile Storage
 Most of the command parameters are stored in flash as NVS data.
 
 The following commands can be used to manipulate and examine (most of) the stored parameters

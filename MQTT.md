@@ -62,6 +62,7 @@ The device publishes the value `online` to this field when it connects to the br
 
 If the connection from the device is lost the broker will change this value to `offline`.
 
+You can find the **device_id** value and status for all registered devices by subscribing to **RAMSES\GATEWAY\\+**
 ## cmd
 Any command that can be issued via the serial interface can be published via `cmd/cmd`.
 Obviously, commands that affect the wifi or MQTT configuration should be avoided.

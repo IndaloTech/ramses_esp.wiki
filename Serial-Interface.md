@@ -10,10 +10,20 @@ The connection to a local 2.4GHz WiFi network is performed via 2 commands
 * wifi ssid _SSID_
 * wifi password _PASSWORD_
 
-When both commands have been used to specify values the device will attempt to connect to the specified network.
+**Note:** An attempt to connect to the network will occur when the SSID is set.
+If the SSID is not an Open Network the password should be specified first.
+
 If either value is mis-typed then after the failure to connect is apparent it is necessary to re-enter one or both of the commands.
 Once new values have been specified it is necessary to trigger a new connection attempt with
 * wifi restart
+
+If switching to an open network it is necessary to erase the network configuration, reboot and then specify the open SSID
+```
+nvs erase nvs.net80211
+reset
+
+wifi ssid <openSSID>
+```
 
 ## MQTT Configuration
 * mqtt broker _BROKER-URL_
@@ -25,7 +35,7 @@ mqtt user mqtt_user
 mqtt password secret
 mqtt broker mqtt://192.168.253.251:1883
 ```
-Note an attempt to connect to the broker will be made as soon as _mqtt broker_ is issued.  If required, specify the username and password first.
+**Note:** an attempt to connect to the broker will be made as soon as _mqtt broker_ is issued.  If required, specify the username and password first.
 
 ## OTA Updates
 The default OTA configuration will attempt to download the LATEST release from the RAMSES_ESP code repository

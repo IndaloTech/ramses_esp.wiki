@@ -1,4 +1,4 @@
-[RAMSES_ESP](https://github.com/IndaloTech/ramses_esp/wiki/ramses_esp)
+[ramses_esp](https://github.com/IndaloTech/ramses_esp/wiki/ramses_esp)
 * [Release Notes](https://github.com/IndaloTech/ramses_esp/wiki/Release-notes)
 * [Hardware](https://github.com/IndaloTech/ramses_esp/wiki/Hardware)
 * [Building Firmware](https://github.com/IndaloTech/ramses_esp/wiki/Building-firmware)

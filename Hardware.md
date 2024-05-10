@@ -1,6 +1,6 @@
-# Indalo‐Tech ramses_esp
+# Indalo‐Tech RAMSES_ESP
 
-The Indalo-Tech _ramses_esp_ is a USB powered device designed to run the RAMSES_ESP firmware.
+The Indalo-Tech **RAMSES_ESP** is a USB powered device designed to run the _ramses_esp_ firmware.
 
 It has an ESP32-S3 WROOM-1 module and E07-900MM10S cc1101 module together with an SMA antenna connector.
 

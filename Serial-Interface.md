@@ -7,8 +7,8 @@ Once WiFi and MQTT have been configured all commands can be issued via topic ['R
 
 ## WiFi Configuration
 The connection to a local 2.4GHz WiFi network is performed via 2 commands
-* wifi ssid _SSID_
 * wifi password _PASSWORD_
+* wifi ssid _SSID_
 
 **Note:** An attempt to connect to the network will occur when the SSID is set.
 If the SSID is not an Open Network the password should be specified first.

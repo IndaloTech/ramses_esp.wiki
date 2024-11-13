@@ -87,6 +87,6 @@ Radio messages received by the device are published by the device here in JSON f
 Radio messages to be transmitted by the device are published here by the host application in JSON format
 ```
 {
-  "msg": "<message to be transmitted as sent to the serial interface",
+  "msg": "<message to be transmitted as sent to the serial interface"
 }
 ```

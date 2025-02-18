@@ -37,6 +37,8 @@ mqtt broker mqtt://192.168.253.251:1883
 ```
 **Note:** an attempt to connect to the broker will be made as soon as _mqtt broker_ is issued.  If required, specify the username and password first.
 
+**Note:** You should configure SNTP if you are going to use MQTT.
+
 ## OTA Updates
 The default OTA configuration will attempt to download the LATEST release from the ramses_esp code repository
 To trigger an OTA update use the following command
@@ -68,6 +70,7 @@ ota url <https://github.com/your repository>
 e.g.
 sntp server pool.ntp.org
 ```
+**Note:** SNTP requires a device reset (software or hardware) after configuration.
 
 ## Timezone Configuration
 * timezone _TIMEZONE-STRING_

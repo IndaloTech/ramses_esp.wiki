@@ -37,7 +37,7 @@ mqtt broker mqtt://192.168.253.251:1883
 ```
 **Note:** an attempt to connect to the broker will be made as soon as _mqtt broker_ is issued.  If required, specify the username and password first.
 
-**Note:** You should configure SNTP if you are going to use MQTT.
+**Note:** You should configure SNTP and TIMEZONE to match your host system if you are going to use MQTT.
 
 ## OTA Updates
 The default OTA configuration will attempt to download the LATEST release from the ramses_esp code repository

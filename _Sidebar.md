@@ -25,4 +25,4 @@
       * [rx](https://github.com/IndaloTech/ramses_esp/wiki/MQTT#rx)
       * [tx](https://github.com/IndaloTech/ramses_esp/wiki/MQTT#tx)
 
-* [MQTT](https://github.com/IndaloTech/ramses_esp/wiki/Resideo-Devices)
+* [Resideo Devices](https://github.com/IndaloTech/ramses_esp/wiki/Resideo-Devices)

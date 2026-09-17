@@ -45,7 +45,11 @@ The steps to build and flash the standard firmware on **windows** are
 
    Execute this command
 
-   ```esptool.py --port <port> write_flash 0x0 bootloader.bin 0x8000 partition-table.bin 0xd000 ota_data_initial.bin 0x10000 ramses_esp.bin```
+   `esptool.py --port <port> write_flash
+            0x00000 bootloader.bin
+            0x08000 partition-table.bin
+            0x0d000 ota_data_initial.bin
+            0x10000 ramses_esp.bin`
   
 
    

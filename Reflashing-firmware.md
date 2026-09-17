@@ -31,8 +31,10 @@ The steps to build and flash the standard firmware on **windows** are
 
 3. Flash the device
 
-   Plug in the device and identify the com port using Device Manager
-   It should appear as `JTAG/Serial debug unit (interface 0)COMxx`
+   Plug in the device and identify the com port using Device Manager.
+   It should appear as 
+
+   `JTAG/Serial debug unit (interface 0)COMxx`
 
    If you can't see this device 
    - Press and hold the FUNC button

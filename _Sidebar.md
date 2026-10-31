@@ -22,6 +22,7 @@
     * [MQTT Explorer](https://github.com/IndaloTech/ramses_esp/wiki/MQTT#mqtt_explorer)
     * [MQTT Topics](https://github.com/IndaloTech/ramses_esp/wiki/MQTT#mqtt_topics)
       * [gateway id](https://github.com/IndaloTech/ramses_esp/wiki/MQTT#gateway-id)
+      * [info](https://github.com/IndaloTech/ramses_esp/wiki/MQTT#info)
       * [cmd](https://github.com/IndaloTech/ramses_esp/wiki/MQTT#cmd)
       * [rx](https://github.com/IndaloTech/ramses_esp/wiki/MQTT#rx)
       * [tx](https://github.com/IndaloTech/ramses_esp/wiki/MQTT#tx)

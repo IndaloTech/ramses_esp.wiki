@@ -42,7 +42,7 @@ RAMSES
               |
               -- rx
 ```
-and will subscribe to the following tree
+and will subscribe to the leaves of the following tree
 ```
 RAMSES
   |

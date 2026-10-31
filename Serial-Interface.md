@@ -10,6 +10,11 @@ The connection to a local 2.4GHz WiFi network is performed via 2 commands
 * wifi password _PASSWORD_
 * wifi ssid _SSID_
 
+If your _SSID_ has spaces enclose it in quotes
+```
+wifi ssid "My SSID"
+```
+
 **Note:** An attempt to connect to the network will occur when the SSID is set.
 If the SSID is not an Open Network the password should be specified first.
 

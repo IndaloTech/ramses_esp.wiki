@@ -68,7 +68,7 @@ You can find the **device_id** value and status for all registered devices by su
 ## info
 The device publishes status data for the gateway here
 ```
-firmware: The name of the software
+firmware: The name of the firmware
 version: The version of firmware currently active
 latest: The version of the firmware maarked as latest on the OTA server
 ```

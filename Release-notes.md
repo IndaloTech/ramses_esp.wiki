@@ -1,3 +1,25 @@
+* v0.5.3 Network stability
+<br>Includes pull requests
+<br>[Wifi Stability improvements](https://github.com/IndaloTech/ramses_esp/pull/35)
+<br>[Improve MQTT session handling](https://github.com/IndaloTech/ramses_esp/pull/36)
+<br>Fixes 
+<br>[MQTT server restart results in ramses_esp appearing offline](https://github.com/IndaloTech/ramses_esp/issues/20)
+<br>[Invalid timezone values silently accepted while valid POSIX strings are not Summary](https://github.com/IndaloTech/ramses_esp/issues/23)
+<br>[Repeatedly retry Wi-Fi connection when disconnected](https://github.com/IndaloTech/ramses_esp/issues/27)
+<br>[MQTT misconfigured broker causes reboot loop](https://github.com/IndaloTech/ramses_esp/issues/30)
+<br>[Stick stops retrying Wi-Fi after a drop; only a power cycle recovers it (MQTT mode)](https://github.com/IndaloTech/ramses_esp/issues/47)
+
+* v0.4.8 Force CC1101 calibration after long period of RX only
+  Reduces the number of missed messages
+
+* v0.4.9 Minor fixes for cc1101
+
+* v0.4.7 Add timezone to message timestamp
+
+* v0.4.6 Workaround for unexpected MQTT disconnect.
+
+* v0.4.5 Echo serial commands and report network progress
+
 * v0.4.4 Convert MQTT TX to JSON.
 Fixes [Tx topic should accept command packets as JSON and not string](https://github.com/IndaloTech/ramses_esp/issues/2)
 

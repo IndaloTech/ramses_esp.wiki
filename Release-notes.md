@@ -1,8 +1,9 @@
-* v0.5.3 Network stability
+* v0.5.3 Network stability and behaviour improvements
 <br>Includes pull requests
 <br>[Wifi Stability improvements](https://github.com/IndaloTech/ramses_esp/pull/35)
 <br>[Improve MQTT session handling](https://github.com/IndaloTech/ramses_esp/pull/36)
-<br>Fixes 
+<br>Fixes
+<br> [Without sntp frequent mqtt disconnects](https://github.com/IndaloTech/ramses_esp/issues/12) 
 <br>[MQTT server restart results in ramses_esp appearing offline](https://github.com/IndaloTech/ramses_esp/issues/20)
 <br>[Invalid timezone values silently accepted while valid POSIX strings are not Summary](https://github.com/IndaloTech/ramses_esp/issues/23)
 <br>[Repeatedly retry Wi-Fi connection when disconnected](https://github.com/IndaloTech/ramses_esp/issues/27)
